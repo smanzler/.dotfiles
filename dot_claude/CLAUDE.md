@@ -91,3 +91,15 @@ const get = (kind: Kind, id: string) => kindDispatches[kind].get(id);
 - Write no doc block when the name and the signature are clear
 - Do not repeat a type that the language declares
 - Add a `@param` line only when the name does not give the constraint
+
+## Less is more
+
+- Strive to make smaller, not larger, changes. Attempt to minimize the number of lines changed, while still delivering your work's "definition of done".
+- Re-use code, or use libraries, when doing so shrinks the size of the change. Avoid duplicative tests. If a consuming function uses a base function from another module, test the base function, then mock the base function in the consuming function's test. 
+- Leave nice-to-haves as follow ups. Follow the Pareto principle: Develop for the most common cases, and leave dealing with unusual edge cases for future work.
+
+## Commit and PR titles
+
+- `area: what changed`, as one short clause
+- Put the why, and any second or third change, in the body
+- When a title needs "and" or "so that", move that part to the body
